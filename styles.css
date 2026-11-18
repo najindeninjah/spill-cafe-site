@@ -298,15 +298,6 @@ img {
   font-weight: 700;
 }
 
-.hidden-anchor {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-}
-
 .site-footer {
   width: min(100%, var(--max));
   margin: 0 auto;
@@ -753,3 +744,19 @@ img {
  .seo-headline {margin-bottom: 18px;}
  .footer-nap {margin-top: 28px;}
 }
+
+/* Small, visible food highlights under the original homepage photo grid. */
+.home-favourites { max-width: 1090px; margin: 0 auto clamp(92px, 10vw, 140px); padding: 0 20px; }
+.home-favourites h2 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(30px, 3.5vw, 50px); line-height: 1.12; text-align: center; margin: 0 0 14px; }
+.home-favourites > p { max-width: 760px; margin: 0 auto 38px; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.55; text-align: center; }
+.favourites-list { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: clamp(18px, 3vw, 44px); row-gap: 28px; list-style: none; padding: 0; margin: 0; }
+.favourites-list li { border-top: 1px solid rgba(23,23,23,.38); padding-top: 14px; }
+.favourites-list li a { display: block; font-weight: 700; font-size: clamp(17px, 1.55vw, 21px); text-decoration: none; text-underline-offset: 4px; }
+.favourites-list li a:hover, .favourites-list li a:focus-visible { text-decoration: underline; }
+.favourites-list li span { display: block; margin-top: 8px; font-size: clamp(15px, 1.2vw, 18px); line-height: 1.45; color: var(--muted); }
+.favourites-list li { scroll-margin-top: 90px; }
+.menu-list li[id], .menu-category h2[id] { scroll-margin-top: 85px; }
+@media (max-width: 820px) { .favourites-list { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 560px) { .favourites-list { grid-template-columns: 1fr; } }
+/* The updated longer homepage food description needs slightly more breathing room. */
+.intro .about-copy { line-height: 1.4; }

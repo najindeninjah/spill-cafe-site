@@ -1,63 +1,56 @@
-# SPILL THE BEANS CAFE — Search-optimised GitHub Pages website (Nov 2026)
+# SPILL THE BEANS CAFE · SEO update · 16 November 2026
 
 **Website:** https://spill.cafe/  
-**Structure:** Fully static HTML/CSS. No build tools, fonts, JavaScript or paid plugins required.
+**Hosting:** GitHub Pages with existing custom domain `spill.cafe`  
+**Approach:** targeted SEO/content improvements to the existing website, **not a redesign**.
 
-## What is inside
+## What changed
 
-- `index.html` — homepage; original photo-grid styling with clear Asian-fusion cafe heading and dog-friendly/coffee context.
-- `about.html` — two-paragraph story, Glam Adelaide article, 10 customer FAQ entries.
-- `menu.html` — crawlable menu highlights and an easy link to the menu PDF.
-- `hiring.html` — expression-of-interest form, existing FormSubmit service, resume upload.
-- `thanks.html` — confirmation page. `noindex` because it isn't a search landing page.
-- `styles.css` — all styles, original layout and sticky navigation, responsive on iPhone Safari/Chrome.
-- `assets/images/*` — compressed original photos, JPG/WebP.
-- `menu.pdf` — **PLACEHOLDER ONLY** in the website root. Replace it with your real PDF before publishing. Once published, the menu opens at `https://spill.cafe/menu.pdf`.
-- `robots.txt`, `sitemap.xml` — allow public search crawling including OAI-SearchBot, list indexable pages.
-- `CNAME` — configured for `spill.cafe`.
+- `index.html` — removed the leftover placeholder “FROM LOCAL TO LEGEND PLACE”, strengthened visible Asian-fusion / Linden Park / Burnside / dog-friendly / ST. ALi wording, added a small visible “A few SPILL favourites” section linking to exact menu items, improved image alt text and changed the homepage sharing image to an existing landscape cafe photo.
+- `menu.html` — kept all 15 current menu items and descriptions unchanged, added dish-anchor IDs so homepage highlights link to the correct items, improved the menu meta description.
+- `about.html`, `hiring.html` — retained content, FAQ, story, press article and working form markup; refined meta descriptions.
+- `thanks.html` — remains `noindex, follow` and excluded from the sitemap.
+- All HTML pages — business JSON-LD consistently uses the more specific `CafeOrCoffeeShop` type, correct address, local phone, hours, cuisine, social profile URLs, and Google-documented `menu` URL. The business keeps the same `@id` across all pages.
+- `styles.css` — added minimal responsive styling for the new visible homepage favourites. Existing hero grid, sticky navigation and form styles are intact. Removed dead CSS for an unused hidden-text class.
+- `sitemap.xml` — updated modification dates for the pages edited on 16 November 2026.
+- Existing `robots.txt`, `CNAME`, `.nojekyll`, photography and HTML navigation are retained.
 
-## Publish
+## IMPORTANT: Real menu PDF
 
-1. Unzip the package. Upload all the files and `assets` folder to the **root** of your GitHub Pages repository (not the parent ZIP folder).
-2. In repository **Settings > Pages**, select **Deploy from a branch > main > /(root)**. Ensure the custom domain is `spill.cafe` and enable **Enforce HTTPS** once available.
-3. Keep the existing DNS records that connect your domain to GitHub Pages. Do not change DNS unnecessarily.
-4. Replace `menu.pdf` at the repository root with your real menu. **Keep exactly the filename `menu.pdf`**. Upload the replacement to GitHub using `Add file > Upload files` or edit in your local clone.
-5. Check all links and navigation on iPhone Safari, iPhone Chrome and desktop. Open `https://spill.cafe/menu.html`, `https://spill.cafe/sitemap.xml`, `https://spill.cafe/robots.txt`.
-6. FormSubmit **cannot be validated offline**. Test `hiring.html` with a genuine test submission and verify delivery to `hiring@spill.cafe`, including resume attachment and first-time activation if needed.
+**The ZIP deliberately does not include `menu.pdf`**, because the previous ZIP contained only a placeholder PDF. Uploading that placeholder could overwrite your real menu in GitHub.
 
-## Search setup after publishing
+- Keep your current **real** `/menu.pdf` in the repo root.
+- If none exists, upload your actual PDF and name it **`menu.pdf`**.
+- Keep the URL `https://spill.cafe/menu.pdf` unchanged. The HTML menu is at `https://spill.cafe/menu.html`.
 
-1. Verify `spill.cafe` in **Google Search Console**, preferably with a DNS TXT record (domain property). Submit `https://spill.cafe/sitemap.xml` and inspect/request indexing for the homepage, menu and About page.
-2. Verify the site in **Bing Webmaster Tools**. Submit the same sitemap.
-3. Make sure **Google Business Profile**, **Bing Places**, **Apple Business Connect**, Facebook and Instagram use the same cafe name, address, phone, hours, menu URL and primary website.
-4. Keep the actual dishes and opening hours updated. If you change an item, edit `menu.html` and replace the root `menu.pdf` file if necessary. Review public-holiday hours separately.
-5. Optionally run URLs through Google's **Rich Results Test** and URL Inspection after going live. Review real traffic queries in Search Console rather than trying to fill the page with keywords.
+## Deploy to your existing GitHub Pages repository
 
-## Quick edits
+1. Download and unzip the package.
+2. Open the **existing** repo that currently publishes `spill.cafe`.
+3. At the repository root, choose **Add file > Upload files**. Upload the new root HTML/CSS/XML/TXT files and the `assets` directory with its directory structure retained. Replace the old versions. **Do not delete the existing real `menu.pdf`.** If GitHub's web uploader doesn't preserve folders the way you expect, upload from a local Git client instead.
+4. Commit the changes to the branch configured under **Settings > Pages** (usually `main`, folder `/root`).
+5. Keep your current DNS configuration, `CNAME` and custom domain. Do not change DNS merely for this content update.
+6. Verify these live links once GitHub publishes the commit:
+   - `https://spill.cafe/`
+   - `https://spill.cafe/about.html`
+   - `https://spill.cafe/menu.html` and `https://spill.cafe/menu.pdf`
+   - `https://spill.cafe/hiring.html`
+   - `https://spill.cafe/robots.txt` and `https://spill.cafe/sitemap.xml`
+7. Use a real test applicant with a permitted test file on the hiring form; verify email delivery, resume attachment and redirect to `thanks.html`. FormSubmit email delivery **cannot** be fully verified by static file checks. If FormSubmit needs activation, follow the provider's instructions before relying on the form.
+8. Recheck on iPhone Safari, iPhone Chrome, Android Chrome and desktop; test sticky navigation and menu anchor scrolling.
 
-- Change menu highlights in `menu.html` within `<section class="menu-category">`.
-- Change FAQ answers in `about.html` within the `<div class="faq-list">` section. `<details>` makes them accessible click-to-expand panels.
-- Edit home copy under `<section class="intro"` in `index.html`.
-- Edit colours, fonts and spacing in `styles.css`; original logo/header/photo grid and sticky nav are retained.
-- Top navigation and business phone/address are repeated as plain HTML on every page so each page is fast and works without JavaScript. If a link changes, update it in all pages.
-- Structured business details appear within each HTML `<script type="application/ld+json">`. If hours, contact details, menu URL or address change, update the JSON-LD to match **visible** information on the page.
-- If you update a page, update its matching `<lastmod>` date in `sitemap.xml` to reflect a **real** content change.
+## Search tools to complete after publication
 
-## Important pre-publication checks
+- **Google Search Console**: verify domain if necessary, submit `https://spill.cafe/sitemap.xml`, inspect homepage, About and Menu for indexing and errors.
+- **Bing Webmaster Tools**: verify site and submit sitemap.
+- **Google Business Profile**: check that name, hours, address, primary category, menu URL and other public details accurately match the website. If there are temporary public-holiday hours, update GBP accordingly.
+- **Structured data testing**: use Google's Rich Results Test on the live homepage; use Schema.org's validator to confirm JSON-LD schema. Valid schema doesn't guarantee Google rich results.
+- **Performance**: run PageSpeed Insights for real mobile Core Web Vitals/Lighthouse results; the targets are LCP ≤ 2.5 seconds, INP ≤ 200 ms, CLS ≤ 0.1 at the 75th percentile. These are goals, not measured results from this package.
+- **ChatGPT Search**: current `robots.txt` allows `OAI-SearchBot` to crawl public pages; discoverability and recommendations aren't guaranteed.
 
-- **Public-holiday surcharge:** Preserved **15%** from your own `index.html`. Please confirm this is still correct before publishing.
-- **Hours:** Listed as Monday-Sunday 7am–3pm, with PH hours potentially different. Confirm before publishing.
-- **Food descriptions:** The 15 items in `menu.html` reflect the menu list supplied on 2 November 2026. Verify ingredients, dish availability and prices before publishing; the online menu is a highlights page, not an exhaustive priced menu.
-- **Application forms:** The hiring form uses **FormSubmit**, a third-party service; GitHub Pages does not independently send email. Test activation and attachments; consider your privacy requirements for applicant data.
-- **PDF:** The included root `menu.pdf` is a placeholder, NOT the real menu. Replace it before publishing. Your PDF will be available at `https://spill.cafe/menu.pdf`. The HTML link already points there.
+## Content maintenance
 
-## What this SEO work can and cannot do
-
-We use descriptive page titles, accurate on-page information, Restaurant schema.org markup, canonicals, internal links, a sitemap, responsive pages, and crawl-friendly HTML. We do **not** use hidden keyword blocks, fabricated rankings/reviews, or repetitive location stuffing. Search engines and ChatGPT Search decide independently whether to crawl, index, rank or cite a website; no ranking or recommendation is guaranteed.
-
-## Menu URL and updates
-
-- The menu PDF MUST be named `menu.pdf` and uploaded alongside `index.html`, NOT inside the `assets` folder. Public URL: `https://spill.cafe/menu.pdf`.
-- The searchable HTML menu is `https://spill.cafe/menu.html`; MENUS in the navigation intentionally opens the HTML page first.
-- To update just the PDF later: replace the existing `menu.pdf` in your GitHub repository and commit. Keep the same filename; no link changes needed.
-- The HTML page includes 15 items in three sections. Update the wording in `menu.html` separately whenever the PDF changes.
+- Update dish descriptions and prices as needed in `menu.html`, then upload the real `menu.pdf` separately to match.
+- Change hours consistently in visible HTML, footer, FAQ (if mentioned) and the JSON-LD `openingHoursSpecification` on all pages, and in Google Business Profile.
+- Replace photos with the same filenames to avoid broken links; keep WebP and JPG fallbacks consistent.
+- Avoid hidden keywords, fabricated reviews, or artificially duplicated suburb pages.

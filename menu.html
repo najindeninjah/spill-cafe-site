@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#f7f7f4">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <title>Asian-fusion Brunch Menu in Adelaide | SPILL THE BEANS CAFE</title>
-<meta name="description" content="Explore the Asian-fusion brunch menu at SPILL THE BEANS CAFE in Linden Park: KFC Waffle, Soba Drop, Nanban CK Sando, Haloumi Bun, ST. ALi coffee and more.">
+<meta name="description" content="Explore SPILL THE BEANS CAFE&#x27;s Asian-fusion brunch menu in Linden Park, Adelaide. Discover our KFC Waffle, Soba Drop, Hash Browns Stack, matcha and more.">
 <link rel="canonical" href="https://spill.cafe/menu.html">
 <link rel="alternate" hreflang="en-AU" href="https://spill.cafe/menu.html">
 <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_AU">
 <meta property="og:title" content="Asian-fusion Brunch Menu in Adelaide | SPILL THE BEANS CAFE">
-<meta property="og:description" content="Explore the Asian-fusion brunch menu at SPILL THE BEANS CAFE in Linden Park: KFC Waffle, Soba Drop, Nanban CK Sando, Haloumi Bun, ST. ALi coffee and more.">
+<meta property="og:description" content="Explore SPILL THE BEANS CAFE&#x27;s Asian-fusion brunch menu in Linden Park, Adelaide. Discover our KFC Waffle, Soba Drop, Hash Browns Stack, matcha and more.">
 <meta property="og:url" content="https://spill.cafe/menu.html">
 <meta property="og:image" content="https://spill.cafe/assets/images/menus.jpg">
 <meta property="og:image:alt" content="SPILL THE BEANS CAFE in Linden Park, Adelaide">
@@ -25,7 +25,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Restaurant",
+      "@type": "CafeOrCoffeeShop",
       "@id": "https://spill.cafe/#restaurant",
       "name": "SPILL THE BEANS CAFE",
       "url": "https://spill.cafe/",
@@ -61,15 +61,14 @@
         "closes": "15:00"
       },
       "servesCuisine": [
-        "Asian-fusion",
-        "Breakfast",
-        "Brunch"
+        "Asian-fusion"
       ],
       "hasMenu": "https://spill.cafe/menu.html",
       "sameAs": [
         "https://www.instagram.com/spillthebeansadelaide/",
         "https://www.facebook.com/spillthebeansadelaide/"
-      ]
+      ],
+      "menu": "https://spill.cafe/menu.html"
     },
     {
       "@type": "WebSite",
@@ -86,7 +85,7 @@
       "@id": "https://spill.cafe/menu.html#webpage",
       "url": "https://spill.cafe/menu.html",
       "name": "Asian-fusion Brunch Menu in Adelaide | SPILL THE BEANS CAFE",
-      "description": "Explore the Asian-fusion brunch menu at SPILL THE BEANS CAFE in Linden Park: KFC Waffle, Soba Drop, Nanban CK Sando, Haloumi Bun, ST. ALi coffee and more.",
+      "description": "Explore SPILL THE BEANS CAFE's Asian-fusion brunch menu in Linden Park, Adelaide. Discover our KFC Waffle, Soba Drop, Hash Browns Stack, matcha and more.",
       "inLanguage": "en-AU",
       "isPartOf": {
         "@id": "https://spill.cafe/#website"
@@ -134,19 +133,19 @@
   <section class="menu-category">
     <h2>Asian-fusion favourites</h2>
     <ul class="menu-list">
-      <li>
+      <li id="kfc-waffle">
         <h3>KFC Waffle</h3>
         <p>Korean-style karaage fried chicken, a waffle and our house gochujang glaze.</p>
       </li>
-      <li>
+      <li id="soba-drop">
         <h3>Soba Drop</h3>
         <p>Avocado, edamame, cucumber, pickled onions, carrot, nori, seaweed, fried shallots and Sriracha mayo, with a choice of grilled chicken or smoked salmon.</p>
       </li>
-      <li>
+      <li id="nanban-ck-sando">
         <h3>Nanban CK Sando</h3>
         <p>Fried chicken, Nanban sauce, tartar sauce, cucumber, red onion and mixed greens.</p>
       </li>
-      <li>
+      <li id="chilli-scrambled-eggs">
         <h3>Chilli Scrambled Eggs</h3>
         <p>A brunch favourite with a little extra heat.</p>
       </li>
@@ -159,7 +158,7 @@
   <section class="menu-category">
     <h2>Brunch classics &amp; lighter plates</h2>
     <ul class="menu-list">
-      <li>
+      <li id="hash-browns-stack">
         <h3>Hash Browns Stack</h3>
         <p>Three hash browns, double bacon, avocado, tomato salsa, a sunny-side-up egg and gremolata crumbs.</p>
       </li>
@@ -190,7 +189,7 @@
     </ul>
   </section>
   <section class="menu-category">
-    <h2>Coffee, matcha &amp; drinks</h2>
+    <h2 id="coffee-matcha">Coffee, matcha &amp; drinks</h2>
     <ul class="menu-list">
       <li>
         <h3>ST. ALi Coffee</h3>
